@@ -12,7 +12,7 @@ function App() {
     imageUrl: jaiverImage,
     isVerified: true
   };
-
+//
   return (
     <div className="app">
       <NavBar />
